@@ -380,6 +380,7 @@ type V2SearchMeta struct {
 	Count         int     `json:"count,omitempty"`
 	TookMs        int     `json:"took_ms,omitempty"`
 	HasMore       bool    `json:"has_more,omitempty"`
+	Partial       *bool   `json:"partial,omitempty"`
 	TotalPages    int     `json:"total_pages,omitempty"`
 	MaxScore      float64 `json:"max_score,omitempty"`
 	FilterID      string  `json:"filter_id,omitempty"`
